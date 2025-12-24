@@ -1,6 +1,6 @@
 # Assignment: Data Analysis Toolkit
 # Course: PITP Python Programming
-# Student: Maryam Jawaid
+# Student: Mahnoor Jawaid
 
 import pandas as pd
 import numpy as np
