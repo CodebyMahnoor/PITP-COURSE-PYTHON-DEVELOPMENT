@@ -1,6 +1,6 @@
 # Assignment: Data Analysis Toolkit
 # Course: PITP Python Programming
-# Student: Maryam Jawaid
+# Student: Mahnoor Jawaid
 
 import pandas as pd
 import numpy as np
@@ -17,10 +17,10 @@ def load_data(filename):
 
 def analyze_data(data):
     """Basic data analysis"""
-    print("📊 Data Info:")
+    print("Data Info:")
     print(data.info())
 
-    print("\n📈 Statistical Summary:")
+    print("\n Statistical Summary:")
     print(data.describe())
 
 def main():

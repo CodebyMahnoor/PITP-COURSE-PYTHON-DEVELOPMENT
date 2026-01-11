@@ -27,23 +27,21 @@ else:
 
 import random
 
-print("Welcome to Number Guessing Game!")
+number = random.randint(1, 10)
+guess = 0
 
-secret_number = random.randint(1, 10)   # computer ek number pick karega
+print("Number Guessing Game")
+print("Guess a number between 1 and 10")
 
-guess = None   # guess ko pehle None rakha
+while guess != number:
+    guess = int(input("Enter your guess: "))
 
-while guess != secret_number:   # jab tak guess sahi na ho
-    guess = int(input("Guess a number between 1 and 10: "))
-
-    if guess == secret_number:
-        print("Correct! You guessed the right number!")
-    elif guess > secret_number:
-        print("Too high! Try again.")   # zyada ho gaya
+    if guess < number:
+        print("Too low")
+    elif guess > number:
+        print("Too high")
     else:
-        print("You Guess Wrong Number")    # kam ho gaya
-
-print("Thanks for playing!")
+        print("Correct! You guessed the right number 🎉")
 
 
 
